@@ -1,6 +1,10 @@
 require("config.lazy")
 
-vim.cmd.colorscheme("habamax")
+vim.g.mapleader = " "
+
+-- require("kanagawa").load("wave")
+-- require("kanagawa").load("dragon")
+require("kanagawa").load("lotus")
 
 vim.opt.shell = "bash"
 vim.opt.shellcmdflag = "-c"
@@ -14,3 +18,6 @@ vim.opt.shiftwidth = 4
 vim.opt.expandtab = false
 vim.opt.list = true
 vim.opt.listchars:append("trail:@")
+
+require('telescope').load_extension('fzf')
+
