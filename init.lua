@@ -19,5 +19,3 @@ vim.opt.expandtab = false
 vim.opt.list = true
 vim.opt.listchars:append("trail:@")
 
-require('telescope').load_extension('fzf')
-
