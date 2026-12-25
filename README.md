@@ -11,7 +11,7 @@ A minimal personal Neovim setup: editor options in `init.lua`, plugins managed b
 ## SETTINGS
 
 - Colorscheme: `kanagawa` (`dragon`)
-- Shell: `bash`
+- Shell: `zsh`
 - Leader: `Space`
 - Numbers: absolute and relative
 - Indent: 4 spaces wide, tabs kept
@@ -98,7 +98,7 @@ A minimal personal Neovim setup: editor options in `init.lua`, plugins managed b
 
 #### noice.nvim
 
-[folke/noice.nvim](https://github.com/folke/noice.nvim):Command panel; replaces the cmdline UI with a centered floating popup and improves messages and the popupmenu.
+[folke/noice.nvim](https://github.com/folke/noice.nvim):Command panel; shows the cmdline in a centered floating popup while keeping Neovim's original message and warning display.
 
 #### nvim-autopairs
 
@@ -124,6 +124,7 @@ A minimal personal Neovim setup: editor options in `init.lua`, plugins managed b
 
 [oil.nvim](https://github.com/stevearc/oil.nvim):File manager; edits the filesystem like a buffer.
 
+- `-`  open parent directory in oil
 - `:Oil`  edit filesystem as a buffer
 
 #### pi.nvim

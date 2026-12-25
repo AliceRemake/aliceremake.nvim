@@ -4,5 +4,20 @@ return {
 	dependencies = {
 		"MunifTanjim/nui.nvim",
 	},
-	opts = {},
+	opts = {
+		messages = {
+			enabled = false,
+		},
+		notify = {
+			enabled = false,
+		},
+		lsp = {
+			progress = {
+				enabled = false,
+			},
+			message = {
+				enabled = false,
+			},
+		},
+	},
 }
