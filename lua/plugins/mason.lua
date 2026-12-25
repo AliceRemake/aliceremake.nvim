@@ -7,7 +7,7 @@ return {
 		"williamboman/mason-lspconfig.nvim",
 		dependencies = { "williamboman/mason.nvim", "neovim/nvim-lspconfig" },
 		opts = {
-			ensure_installed = { "clangd", "pyright", "lua_ls" },
+			ensure_installed = { "clangd", "basedpyright", "lua_ls" },
 			automatic_enable = true,
 		},
 	},

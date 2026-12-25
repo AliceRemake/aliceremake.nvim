@@ -60,7 +60,7 @@ A minimal personal Neovim setup: editor options in `init.lua`, plugins managed b
 
 #### mason-lspconfig.nvim
 
-[mason-lspconfig.nvim](https://github.com/mason-org/mason-lspconfig.nvim):LSP bridge; automatically installs and enables clangd, pyright, and lua_ls through Mason.
+[mason-lspconfig.nvim](https://github.com/mason-org/mason-lspconfig.nvim):LSP bridge; automatically installs and enables clangd, basedpyright, and lua_ls through Mason.
 
 #### mason.nvim
 
@@ -102,7 +102,7 @@ A minimal personal Neovim setup: editor options in `init.lua`, plugins managed b
 
 #### nvim-lspconfig
 
-[nvim-lspconfig](https://github.com/neovim/nvim-lspconfig):LSP configuration; configures lua_ls and provides definition and reference lookup for C, Python, and Lua.
+[nvim-lspconfig](https://github.com/neovim/nvim-lspconfig):LSP configuration; configures lua_ls and provides definition and reference lookup for C, Python (basedpyright), and Lua.
 
 - `gd`  jump to definition
 - `gr`  list references in quickfix

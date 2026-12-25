@@ -7,7 +7,7 @@ require("kanagawa").load("dragon")
 -- require("kanagawa").load("lotus")
 
 vim.opt.shell = "zsh"
-vim.opt.shellcmdflag = "-ic"
+vim.opt.shellcmdflag = "-c"
 vim.opt.shellquote = ""
 vim.opt.shellxquote = ""
 vim.opt.number = true

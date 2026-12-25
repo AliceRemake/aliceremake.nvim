@@ -1,6 +1,13 @@
 return {
 	"neovim/nvim-lspconfig",
 	config = function()
+		vim.lsp.config("basedpyright", {
+			settings = {
+				basedpyright = {
+					analysis = { typeCheckingMode = "standard" },
+				},
+			},
+		})
 		vim.lsp.config("lua_ls", {
 			settings = {
 				Lua = {
