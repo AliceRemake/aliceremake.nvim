@@ -96,6 +96,10 @@ A minimal personal Neovim setup: editor options in `init.lua`, plugins managed b
 - `<C-k>`  add cursor above in same column
 - `<Esc>`  clear all cursors
 
+#### noice.nvim
+
+[folke/noice.nvim](https://github.com/folke/noice.nvim):Command panel; replaces the cmdline UI with a centered floating popup and improves messages and the popupmenu.
+
 #### nvim-autopairs
 
 [nvim-autopairs](https://github.com/windwp/nvim-autopairs):Auto-pairs; automatically closes brackets and quotes.
