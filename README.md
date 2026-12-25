@@ -122,6 +122,18 @@ A minimal personal Neovim setup: editor options in `init.lua`, plugins managed b
 
 - `:Oil`  edit filesystem as a buffer
 
+#### pi.nvim
+
+[pi.nvim](https://github.com/alex35mil/pi.nvim):Pi agent integration; runs `pi --mode rpc` in the background and provides an in-editor chat with file mentions, diff review, and session resume.
+
+- `<leader>pp`  open chat in side layout
+- `<leader>pf`  open chat in float layout
+- `<leader>pl`  toggle layout
+- `<leader>pc`  continue the most recent session
+- `<leader>pr`  pick and resume a past session
+- `<leader>pm`  mention the current file or selection
+- `<leader>pa`  open the next attention request
+
 #### plenary.nvim
 
 [plenary.nvim](https://github.com/nvim-lua/plenary.nvim):Lua utility library; required by telescope.nvim.
