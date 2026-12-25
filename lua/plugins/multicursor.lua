@@ -6,7 +6,7 @@ return {
 		mc.setup()
 		local set = vim.keymap.set
 		set({ "n", "x" }, "<C-n>", function() mc.matchAddCursor(1) end)
-		set({ "n", "x" }, "<C-p>", function() mc.matchAddCursor(-1) end)
+		set({ "n", "x" }, "<C-N>", function() mc.matchAddCursor(-1) end)
 		set({ "n", "x" }, "<C-j>", function() mc.lineAddCursor(1) end)
 		set({ "n", "x" }, "<C-k>", function() mc.lineAddCursor(-1) end)
 		mc.addKeymapLayer(function(layerSet)
