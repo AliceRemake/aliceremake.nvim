@@ -138,6 +138,10 @@ A minimal personal Neovim setup: editor options in `init.lua`, plugins managed b
 
 [plenary.nvim](https://github.com/nvim-lua/plenary.nvim):Lua utility library; required by telescope.nvim.
 
+#### smear-cursor.nvim
+
+[sphamba/smear-cursor.nvim](https://github.com/sphamba/smear-cursor.nvim):Cursor animation; animates the cursor as it moves between positions.
+
 #### telescope-fzf-native.nvim
 
 [telescope-fzf-native.nvim](https://github.com/nvim-telescope/telescope-fzf-native.nvim):Native FZF sorter; accelerates telescope.nvim matching and sorting.
