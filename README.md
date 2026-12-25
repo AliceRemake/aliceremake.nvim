@@ -21,7 +21,7 @@ A minimal personal Neovim setup: editor options in `init.lua`, plugins managed b
 
 #### blink.cmp
 
-[blink.cmp](https://github.com/Saghen/blink.cmp):Completion plugin; provides LSP, path, snippet, and buffer completions with the default preset.
+[blink.cmp](https://github.com/Saghen/blink.cmp):Completion plugin; provides LSP, path, snippet, and buffer completions with the default preset, plus pi's `@files` and `/commands` source in the `pi-chat-prompt` buffer.
 
 - `<C-space>`  open completion menu or docs
 - `<C-n>` / `<C-p>`  select next or previous item
