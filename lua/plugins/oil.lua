@@ -2,7 +2,13 @@ return {
 	'stevearc/oil.nvim',
 	---@module 'oil'
 	---@type oil.SetupOpts
-	opts = {},
+	opts = {
+		view_options = {
+			is_always_hidden = function(name)
+				return name == "__pycache__"
+			end,
+		},
+	},
 	config = function(_, opts)
 		require("oil").setup(opts)
 		vim.keymap.set("n", "-", "<CMD>Oil<CR>", { desc = "Open parent directory" })
