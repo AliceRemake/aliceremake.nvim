@@ -7,6 +7,7 @@ return {
 	},
 	config = function(_, opts)
 		require("pi").setup(opts)
+		require("pi.ui.chat.history")._render_tables = function() end
 		vim.keymap.set({ "n", "v" }, "<leader>pp", function() vim.cmd("PiContinue layout=side") end, { desc = "Pi side" })
 		vim.keymap.set({ "n", "v" }, "<leader>pf", function() vim.cmd("PiContinue layout=float") end, { desc = "Pi float" })
 		vim.keymap.set({ "n", "v" }, "<leader>pl", "<Cmd>PiToggleLayout<CR>", { desc = "Pi toggle layout" })
