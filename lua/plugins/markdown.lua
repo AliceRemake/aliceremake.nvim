@@ -34,6 +34,8 @@ return {
 			},
 			pipe_table = {
 				preset = "round",
+				head = "RenderMarkdownTableHead",
+				row = "RenderMarkdownTableRow",
 			},
 			overrides = {
 				filetype = {
