@@ -37,6 +37,11 @@ return {
 				head = "RenderMarkdownTableHead",
 				row = "RenderMarkdownTableRow",
 			},
+			win_options = {
+				concealcursor = {
+					rendered = "nvc",
+				},
+			},
 			overrides = {
 				filetype = {
 					["pi-chat-history"] = {
