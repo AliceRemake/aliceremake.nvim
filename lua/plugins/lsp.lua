@@ -4,7 +4,7 @@ return {
 		vim.lsp.config("basedpyright", {
 			settings = {
 				basedpyright = {
-					analysis = { typeCheckingMode = "standard" },
+					analysis = { typeCheckingMode = "strict" },
 				},
 			},
 		})
