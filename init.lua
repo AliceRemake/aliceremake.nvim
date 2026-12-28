@@ -6,10 +6,12 @@ vim.g.mapleader = " "
 require("kanagawa").load("dragon")
 -- require("kanagawa").load("lotus")
 
-vim.opt.shell = "zsh"
-vim.opt.shellcmdflag = "-c"
-vim.opt.shellquote = ""
-vim.opt.shellxquote = ""
+if vim.fn.has("win32") == 0 then
+	vim.opt.shell = "zsh"
+	vim.opt.shellcmdflag = "-c"
+	vim.opt.shellquote = ""
+	vim.opt.shellxquote = ""
+end
 vim.opt.number = true
 vim.opt.relativenumber = true
 vim.opt.tabstop = 4
