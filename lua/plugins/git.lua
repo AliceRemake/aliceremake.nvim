@@ -1,11 +1,9 @@
 return {
 	{
 		'lewis6991/gitsigns.nvim',
-		opts = {
-			diffthis = { unified = true },
-		},
+		opts = {},
 		keys = {
-			{ "<leader>hd", "<Cmd>Gitsigns diff --diff=unified<CR>", desc = "Git diff" },
+			{ "<leader>hd", "<Cmd>Gitsigns diff<CR>", desc = "Git diff" },
 		},
 	},
 }

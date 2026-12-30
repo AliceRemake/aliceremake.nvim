@@ -16,6 +16,13 @@ A minimal personal Neovim setup: editor options in `init.lua`, plugins managed b
 - Numbers: absolute and relative
 - Indent: 4 spaces wide, tabs kept
 - Whitespace: trailing chars shown as `@`
+- Command line: hidden (`cmdheight = 0`), mode not shown
+- Python: `PYTHONUTF8=1` and `PYTHONIOENCODING=utf-8`
+
+## KEYMAPS
+
+- `<Esc>`  clear search highlight
+- `<C-l>`  check for external file changes
 
 ## PLUGINS
 
@@ -32,10 +39,26 @@ A minimal personal Neovim setup: editor options in `init.lua`, plugins managed b
 
 [bufferline.nvim](https://github.com/akinsho/bufferline.nvim):Bufferline; displays open buffers with their buffer IDs as numbers.
 
+#### colorful-winsep.nvim
+
+[nvim-zh/colorful-winsep.nvim](https://github.com/nvim-zh/colorful-winsep.nvim):Window separator; highlights the active window separator on `WinLeave` with animation disabled.
+
+#### conform.nvim
+
+[conform.nvim](https://github.com/stevearc/conform.nvim):Formatter; formats JSON and JSONL buffers using the external `jq` binary, which must be available on `PATH`.
+
+- `:Format`  format current buffer
+- `:ConformInfo`  show formatter status
+
+#### faster.nvim
+
+[pteroctopus/faster.nvim](https://github.com/pteroctopus/faster.nvim):Big-file mode; disables expensive features for large files, long lines, and macro execution.
+
 #### gitsigns.nvim
 
 [gitsigns.nvim](https://github.com/lewis6991/gitsigns.nvim):Git signs; shows changes in the sign column and provides diff, blame, and hunk actions.
 
+- `<leader>hd`  review staged and unstaged changes in the diff panel
 - `:Gitsigns diffthis HEAD`  diff current file against HEAD
 - `:Gitsigns blame`  open blame split
 - `:Gitsigns toggle_current_line_blame`  toggle inline blame
@@ -50,13 +73,9 @@ A minimal personal Neovim setup: editor options in `init.lua`, plugins managed b
 
 - `:Lazy`  open plugin manager
 
-#### markdown-preview.nvim
+#### lualine.nvim
 
-[markdown-preview.nvim](https://github.com/iamcco/markdown-preview.nvim):Markdown preview; renders Markdown and LaTeX in the browser using Node installed via npm.
-
-- `:Mdp`  toggle preview
-- `:MarkdownPreview`  open preview
-- `:MarkdownPreviewStop`  stop preview
+[nvim-lualine/lualine.nvim](https://github.com/nvim-lualine/lualine.nvim):Statusline; shows the current mode, git branch, diagnostics, and file info with the colorscheme's theme.
 
 #### mason-lspconfig.nvim
 
@@ -73,14 +92,18 @@ A minimal personal Neovim setup: editor options in `init.lua`, plugins managed b
 - `ga`  align selected text
 - `gA`  align with preview
 
+#### mini.clue
+
+[nvim-mini/mini.clue](https://github.com/nvim-mini/mini.clue):Key hint menu; installed but lazy-loaded, not enabled by default. Use `:Lazy load mini.clue` to enable manually.
+
 #### mini.move
 
 [mini.move](https://github.com/nvim-mini/mini.move):Line and selection mover; moves the current line or visual selection in any direction.
 
-- `<M-h>`  move line or selection left
-- `<M-j>`  move line or selection down
-- `<M-k>`  move line or selection up
-- `<M-l>`  move line or selection right
+- `<M-h>` / `<M-Left>`  move line or selection left
+- `<M-j>` / `<M-Down>`  move line or selection down
+- `<M-k>` / `<M-Up>`  move line or selection up
+- `<M-l>` / `<M-Right>`  move line or selection right
 
 #### multicursor.nvim
 
@@ -102,7 +125,7 @@ A minimal personal Neovim setup: editor options in `init.lua`, plugins managed b
 
 #### nvim-lspconfig
 
-[nvim-lspconfig](https://github.com/neovim/nvim-lspconfig):LSP configuration; configures lua_ls and provides definition and reference lookup for C, Python (basedpyright), and Lua.
+[nvim-lspconfig](https://github.com/neovim/nvim-lspconfig):LSP configuration; configures basedpyright (strict, workspace diagnostics) and lua_ls, and reloads buffers on external file changes.
 
 - `gd`  jump to definition
 - `gr`  list references in quickfix
@@ -114,18 +137,18 @@ A minimal personal Neovim setup: editor options in `init.lua`, plugins managed b
 
 #### nvim-web-devicons
 
-[nvim-web-devicons](https://github.com/nvim-tree/nvim-web-devicons):Icon provider; supplies filetype icons for bufferline and oil.
+[nvim-web-devicons](https://github.com/nvim-tree/nvim-web-devicons):Icon provider; supplies filetype icons for bufferline, lualine, and oil.
 
 #### oil.nvim
 
-[oil.nvim](https://github.com/stevearc/oil.nvim):File manager; edits the filesystem like a buffer.
+[oil.nvim](https://github.com/stevearc/oil.nvim):File manager; edits the filesystem like a buffer and hides `__pycache__`.
 
 - `-`  open parent directory in oil
 - `:Oil`  edit filesystem as a buffer
 
 #### pi.nvim
 
-[pi.nvim](https://github.com/alex35mil/pi.nvim):Pi agent integration; runs `pi --mode rpc` in the background and provides an in-editor chat with file mentions, diff review, and session resume.
+[pi.nvim](https://github.com/alex35mil/pi.nvim):Pi agent integration; runs `pi-launcher.js --mode rpc` through Node in the background and provides an in-editor chat with file mentions, diff review, and session resume. Chat history is rendered with render-markdown.nvim.
 
 - `<leader>pp`  open chat in side layout
 - `<leader>pf`  open chat in float layout
@@ -134,10 +157,15 @@ A minimal personal Neovim setup: editor options in `init.lua`, plugins managed b
 - `<leader>pr`  pick and resume a past session
 - `<leader>pm`  mention the current file or selection
 - `<leader>pa`  open the next attention request
+- `<PageUp>` / `<PageDown>`  scroll chat history in pi panels
 
 #### plenary.nvim
 
 [plenary.nvim](https://github.com/nvim-lua/plenary.nvim):Lua utility library; required by telescope.nvim.
+
+#### render-markdown.nvim
+
+[MeanderingProgrammer/render-markdown.nvim](https://github.com/MeanderingProgrammer/render-markdown.nvim):Markdown renderer; renders Markdown, tables, and code blocks in markdown buffers and pi chat history.
 
 #### smear-cursor.nvim
 
@@ -156,5 +184,22 @@ A minimal personal Neovim setup: editor options in `init.lua`, plugins managed b
 - `<leader>fb`  switch buffers
 - `<leader>fr`  recent files
 - `<leader>fh`  help tags
-- `<leader>fs`  document symbols
-- `<leader>fS`  workspace symbols
+- `<leader>fs`  workspace symbols
+
+#### todo-comments.nvim
+
+[folke/todo-comments.nvim](https://github.com/folke/todo-comments.nvim):TODO highlighter; highlights TODO, FIXME, HACK, WARN, NOTE, and other comment tags.
+
+#### top.nvim
+
+[szaffarano/top.nvim](https://github.com/szaffarano/top.nvim):System monitor; opens process viewers in a floating window.
+
+- `:TaskCPU`  open btop4win
+- `:TaskGPU`  open nvitop
+
+#### trouble.nvim
+
+[folke/trouble.nvim](https://github.com/folke/trouble.nvim):Diagnostics panel; lists workspace diagnostics in a structured view.
+
+- `<leader>xx`  toggle workspace diagnostics
+- `:Trouble`  open trouble
