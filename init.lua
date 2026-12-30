@@ -2,10 +2,6 @@ require("config.lazy")
 
 vim.g.mapleader = " "
 
--- require("kanagawa").load("wave")
-require("kanagawa").load("dragon")
--- require("kanagawa").load("lotus")
-
 vim.opt.shell = "zsh"
 vim.opt.shellcmdflag = "-c"
 vim.opt.shellquote = ""

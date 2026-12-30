@@ -2,5 +2,9 @@ return {
 	"rebelot/kanagawa.nvim",
 	lazy = false,
 	priority = 1000,
-	opts = {}
+	opts = { theme = "dragon" },
+	config = function(_, opts)
+		require("kanagawa").setup(opts)
+		require("kanagawa").load(opts.theme)
+	end,
 }
