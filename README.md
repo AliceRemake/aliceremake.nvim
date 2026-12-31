@@ -26,6 +26,16 @@ A minimal personal Neovim setup: editor options in `init.lua`, plugins managed b
 
 ## PLUGINS
 
+#### alpha-nvim
+
+[goolord/alpha-nvim](https://github.com/goolord/alpha-nvim):Dashboard; shows a centered sleeping cat welcome screen when no buffer is open, with date, plugin count, and responsive buttons.
+
+- `h`  recent files
+- `b`  open buffers
+- `y`  open Oil file browser
+- `/`  live grep
+- `v`  open Neovim options
+- `p`  open lazy.nvim
 #### blink.cmp
 
 [blink.cmp](https://github.com/Saghen/blink.cmp):Completion plugin; provides LSP and path completions with the default preset, plus pi's `@files` and `/commands` source in the `pi-chat-prompt` buffer.
